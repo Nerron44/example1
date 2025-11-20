@@ -1,0 +1,154 @@
+@import "nullstyle.css";
+.button{
+
+}
+.button_1{
+  margin: 50px 0 0 50px;
+  text-decoration: none;
+  display: inline-block;
+  line-height: 60px;
+  padding: 0 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 18px;
+  border-radius: 10px;
+  top: 0;
+  position: relative;
+  color: #fff;
+  background-color: #5e5373;
+  box-shadow: 0 5px 0 #3c354a;
+  transition-duration: 1s,100ms,100ms;
+  transition-property: background-color,top,box-shadow;
+  transition-delay: 0s,0.5s,0.5s;
+  &:hover{
+    top: 2px;
+    box-shadow: 0 3px 0 #3c354a;
+    background-color: #18b5a4;
+  }
+}
+.button_2{
+  display: block;
+  margin: 50px 0 0 50px;
+  min-width: 300px;
+  width: 500px;
+  line-height: 60px;
+  letter-spacing: 2px;
+  font-size: 18px;
+ border-radius: 10px;
+  color: #fff;
+  background-color: #5e5373;
+  text-transform: uppercase;
+  transition-duration: 1s;
+  transition-timing-function: ease;
+  &:hover{
+    width: 1000px;
+  }
+}
+.button_3{
+  display: block;
+  margin: 50px 0 0 50px;
+  min-width: 300px;
+  width: 500px;
+  line-height: 60px;
+  letter-spacing: 2px;
+  font-size: 18px;
+  border-radius: 10px;
+  color: #fff;
+  background-color: #18b5a4;
+  text-transform: uppercase;
+  transition-duration: 1s;
+  transition-timing-function: ease-in;
+  &:hover{
+    width: 1000px;
+  }
+}
+////.button_4{
+////  display: block;
+////  margin: 50px 0 0 50px;
+////  min-width: 300px;
+////  width: 500px;
+////  line-height: 60px;
+////  letter-spacing: 2px;
+////  font-size: 18px;
+////  border-radius: 10px;
+////  color: #fff;
+////  background-color: #ece89d;
+////  text-transform: uppercase;
+////  transition-duration: 1s;
+////  transition-timing-function: ease-out;
+////  &:hover{
+////    width: 1000px;
+////  }
+////}
+////.button_5{
+////  display: block;
+////  margin: 50px 0 0 50px;
+////  min-width: 300px;
+////  width: 500px;
+////  line-height: 60px;
+////  letter-spacing: 2px;
+////  font-size: 18px;
+////  border-radius: 10px;
+////  color: #fff;
+////  background-color: #5e5373;
+////  text-transform: uppercase;
+////  transition-duration: 1s;
+////  transition-timing-function: ease-in-out;
+////  &:hover{
+////    width: 1000px;
+////  }
+////}
+////.button_6{
+////  display: block;
+////  margin: 50px 0 0 50px;
+////  min-width: 300px;
+////  width: 500px;
+////  line-height: 60px;
+////  letter-spacing: 2px;
+////  font-size: 18px;
+////  border-radius: 10px;
+////  color: #fff;
+////  text-transform: uppercase;
+////  transition-duration: 1s;
+////  background-color: #18b5a4;
+////  transition-timing-function: linear;
+////  &:hover{
+////    width: 1000px;
+////  }
+////}
+////.button_7{
+////  display: block;
+////  margin: 50px 0 0 50px;
+////  min-width: 300px;
+////  width: 500px;
+////  line-height: 60px;
+////  letter-spacing: 2px;
+////  font-size: 18px;
+////  border-radius: 10px;
+////  color: #fff;
+////  background-color: red;
+////  text-transform: uppercase;
+////  transition-duration: 1s;
+////  transition-timing-function: steps(2,start);
+////  &:hover{
+////    width: 1000px;
+////  }
+////}
+////.button_8{
+////  display: block;
+////  margin: 50px 0 0 50px;
+////  min-width: 300px;
+////  width: 500px;
+////  line-height: 60px;
+////  letter-spacing: 2px;
+////  font-size: 18px;
+////  border-radius: 10px;
+////  color: #fff;
+////  background-color: #333;
+////  text-transform: uppercase;
+////  transition-duration: 1s;
+////  transition-timing-function: cubic-bezier(0.68,-0.55,0.265,1.55);
+////  &:hover{
+////    width: 1000px;
+////  }
+////}
